@@ -221,3 +221,22 @@ All prompts used during the development of this project, listed chronologically:
 12. **Providing Complete Raw Markdown Code**
     > *"Could you provide the complete `README.md` file inside a single raw Markdown code block so I can copy it directly?"*
     - **Outcome:** Delivered the complete, copy-ready `README.md` inside a properly fenced Markdown code block.
+
+
+## Screenshots
+
+### Core Notice Flows
+| Notices List | Notice Opened (In Place) | Save Failed (Rollback) |
+| :---: | :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/3e7855e1-bf91-46ee-a192-ab5e4cf18f6c" width="240" alt="Notices List"/> | <img src="https://github.com/user-attachments/assets/3e7855e1-bf91-46ee-a192-ab5e4cf18f6c" width="240" alt="Notice Opened in Place"/> | <img src="https://github.com/user-attachments/assets/0e9e4af2-38d5-40c1-a5b5-438577d9333a" width="240" alt="Save Failed Rollback"/> |
+
+### UI States (Loading, Empty & Error)
+| Loading State | Error State |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/349191c4-2127-4855-8bfc-c1dc7d463c88" width="240" alt="Loading State"/> | <img src="https://github.com/user-attachments/assets/4ee31753-441e-41b5-a032-e019d737bb0f" width="240" alt="Error State"/> |
+
+---
+
+https://github.com/user-attachments/assets/6ad34066-334b-4c92-95fc-94271c0532d7
+
+
